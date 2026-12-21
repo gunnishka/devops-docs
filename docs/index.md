@@ -13,4 +13,3 @@
 
 Адрес будущего сайта: `https://gunnishka.github.io/devops-docs/`.
 
-[Приложение к регламенту](missing-page.md)
