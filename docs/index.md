@@ -12,3 +12,5 @@
 4. GitHub Pages публикует артефакт сборки.
 
 Адрес будущего сайта: `https://gunnishka.github.io/devops-docs/`.
+
+[Приложение к регламенту](missing-page.md)
